@@ -10,3 +10,4 @@ function average(nums) {
   return sum / nums.length;
 }
 // trigger review
+// test 2
